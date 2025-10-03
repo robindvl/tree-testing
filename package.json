@@ -1,0 +1,14 @@
+{
+  "name": "tree-testing",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "tree.js",
+  "scripts": {
+    "test": "node --test tree.spec.js",
+    "coverage": "node --experimental-test-coverage --test tree.spec.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "private": false
+}
