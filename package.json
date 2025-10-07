@@ -5,10 +5,13 @@
   "type": "module",
   "main": "tree.js",
   "scripts": {
-    "test": "node --test tree.spec.js",
-    "coverage": "node --experimental-test-coverage --test tree.spec.js"
+    "test": "node --test",
+    "test:coverage": "c8 npm run test"
   },
   "author": "",
   "license": "ISC",
-  "private": false
+  "private": false,
+  "devDependencies": {
+    "c8": "^10.1.3"
+  }
 }
